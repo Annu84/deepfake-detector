@@ -1,4 +1,4 @@
-# \# Multi-Modal Deepfake Detector
+## Multi-Modal Deepfake Detector
 
 # 
 
@@ -6,7 +6,7 @@
 
 # 
 
-# \## Motivation
+### Motivation
 
 # 
 
