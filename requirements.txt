@@ -1,0 +1,9 @@
+torch
+torchvision
+timm
+opencv-python==4.10.0.84
+librosa
+gradio
+pillow
+numpy
+facenet-pytorch
